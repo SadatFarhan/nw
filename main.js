@@ -45,7 +45,7 @@ function saveRow() {
 
   // Remove the temporary input row
   const newEntryRow = document.getElementById("newEntryRow");
-  newEntryRow.remove();
+   newEntryRow.remove();
 }
 
 // Attach the addRow function to the button click event
